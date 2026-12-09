@@ -15,10 +15,11 @@ without changing anything for anyone else.
 ## What can be blocked
 
 Visibility, public chat, private messages, join/quit/death messages, TPA, trades, party invites,
-voice, TAB, sounds, particles, poses, graves, containers and claims. Social things (chat, DMs,
-voice, TPA) are blocked both ways as soon as either player turns them on.
+voice (and voice groups), TAB, scoreboard, sounds, particles, poses, InteractionVisualizer,
+graves, containers, claims and claim entry. Social things (chat, DMs, voice, TPA) are blocked both
+ways as soon as either player turns them on.
 
-Settings are saved in SQLite and apply right away.
+Settings are saved in SQLite and apply right away. Targets Paper 26.1.2+ (including 26.2).
 
 ## Integrations
 
